@@ -1,0 +1,1 @@
+ This project analyzes traffic violation data across different hours of the day to identify patterns, peak violation times, and provide data-driven strategic recommendations for law enforcement and public safety campaigns.
